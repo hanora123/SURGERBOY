@@ -1,7 +1,7 @@
 export function Footer() {
   return (
     <footer className="bg-background border-t border-border">
-      <div className="max-w-7xl mx-auto px-6 py-16 relative z-20">
+      <div className="max-w-7xl mx-auto px-6 py-16">
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div>
             <h3 className="font-display text-xl font-black mb-6 tracking-tight">SURGERBOY</h3>

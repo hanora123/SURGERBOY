@@ -34,8 +34,8 @@ export function FloatingPixels() {
     }
   }, [])
   return (
-    <div ref={ref} className="floating-pixels fixed inset-0 z-10 pointer-events-none">
-      {Array.from({ length: 120 }).map((_, i) => {
+    <div ref={ref} className="floating-pixels fixed inset-0 z-30 pointer-events-none" aria-hidden="true">
+      {Array.from({ length: 96 }).map((_, i) => {
         const depth = 0.2 + ((i % 7) * 0.08)
         const left = `${(i * 37) % 100}%`
         const top = `${(i * 53) % 100}%`

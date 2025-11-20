@@ -6,20 +6,7 @@
 }
 
 
-:root {
-  /* Updated color palette for streetwear luxury: bold blacks, vibrant jewel tones, designer colors */
-  --background: #0f0f0f;
-  --foreground: #ffffff;
-  --accent-primary: #d4af37;
-  --accent-secondary: #ff6b35;
-  --accent-tertiary: #8b2e7d;
-  --card: #1a1a1a;
-  --card-foreground: #ffffff;
-  --border: #2a2a2a;
-  --muted: #5a5a5a;
-  --muted-foreground: #a0a0a0;
-  --radius: 0;
-}
+
 
 :root {
   /* Updated color palette for streetwear luxury: bold blacks, vibrant jewel tones, designer colors */
@@ -82,12 +69,28 @@
   .luxury-border {
     border: 2px solid;
   }
+
+  /* variable-backed utility shims for custom palette */
+  .bg-background { background-color: var(--color-background); }
+  .text-foreground { color: var(--color-foreground); }
+  .border-border { border-color: var(--color-border); }
+  .bg-card { background-color: var(--color-card); }
+  .text-muted-foreground { color: var(--color-muted-foreground); }
+  .text-accent-secondary { color: var(--color-accent-secondary); }
+  .bg-accent-secondary { background-color: var(--color-accent-secondary); }
+  .text-accent-primary { color: var(--color-accent-primary); }
+  .bg-accent-primary { background-color: var(--color-accent-primary); }
+  .hover\:bg-accent-primary:hover { background-color: var(--color-accent-primary); }
+  .group:hover .group-hover\:text-accent-secondary { color: var(--color-accent-secondary); }
+  .ring-accent-primary\/20 { --tw-ring-color: rgba(212,175,55,0.2); }
+  .from-accent-secondary\/10 { --tw-gradient-from: rgba(255,107,53,0.1); --tw-gradient-to: transparent; }
   
   .floating-pixels {
     pointer-events: none;
-    opacity: 0.75;
+    opacity: 0.7;
     mix-blend-mode: screen;
     filter: saturate(1.15);
+    mask-image: radial-gradient(ellipse at 50% 50%, transparent 60%, black 92%);
   }
   .floating-pixels > span {
     position: absolute;

@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 export function Story() {
   return (
     <section className="py-24 bg-background border-t border-border">
-      <div className="max-w-6xl mx-auto px-6 relative z-20">
+      <div className="max-w-6xl mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-16 items-center">
           <motion.div
             initial={{ opacity: 0, x: -40 }}

@@ -18,7 +18,7 @@ export function Newsletter() {
 
   return (
     <section className="py-24 bg-card border-t border-b border-border">
-      <div className="max-w-2xl mx-auto px-6 text-center relative z-20">
+      <div className="max-w-2xl mx-auto px-6 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

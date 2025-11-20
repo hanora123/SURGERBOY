@@ -24,14 +24,25 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode
-}>) {
+}) {
   return (
     <html lang="en" className="dark">
-      <body className={`${spaceGrotesk.variable} ${inter.variable} font-body antialiased bg-background text-foreground`}>
+      <body
+        className={`
+          ${spaceGrotesk.variable}
+          ${inter.variable}
+          font-body
+          antialiased
+          text-foreground
+        `}
+      >
+        {/* 🔥 BACKGROUND PIXELS (behind everything) */}
         <FloatingPixels />
-        <div className="relative z-20">
+
+        {/* 🔥 MAIN CONTENT (above pixels) */}
+        <div className="relative z-20 bg-background min-h-screen">
           {children}
           <Analytics />
         </div>
